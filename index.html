@@ -1,93 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portafolio - Miguel Ángel Agudelo</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
         <nav class="menu">
-            <h2>Miguel Angel Agudelo Castañeda</h2>
-            <ul>
-                <li><a href="#Acerca de mi">Acerca de mí</a></li>
-                <li><a href="#Mis proyectos">Mis proyectos</a></li>
-                <li><a href="#Temas de interes">Temas de Interés</a></li>
-                <li><a href="#Contacto">Contacto</a></li>       
-            </ul>
-        </nav>
+    <h2>Miguel Ángel Agudelo Castañeda</h2>
+
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="hamburguesa">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <ul class="menu-list">
+        <li><a href="#acerca">Acerca de mí</a></li>
+        <li><a href="#proyectos">Mis proyectos</a></li>
+        <li><a href="#intereses">Temas de Interés</a></li>
+        <li><a href="#contacto">Contacto</a></li>       
+    </ul>
+</nav>
+
     </header>
+
     <main>
-     <section class="secciones" id="Acerca de mi">
+
+   
+        <section class="secciones" id="acerca">
             <h2>Acerca de mí</h2>
+
             <div class="Foto">
-                <img src="bichin.png"alt="Foto de Miguel angel agudelo.">
-            <p>
-                Soy estudiante de Análisis y Desarrollo de Software, con un gran interés en aprender y fortalecer mis habilidades en programación.<br>
-                Me considero una persona responsable, puntual, amable y respetuosa.<br>
-                Disfruto trabajar en equipo, comunicarme de manera efectiva con mis compañeros y aportar siempre lo mejor de mí en cada proyecto o tarea que realizo.
-            </p>
+                <img src="bichin.png" alt="Foto de Miguel Ángel Agudelo">
+
+                <p>
+                Soy estudiante de Análisis y Desarrollo de Software con gran motivación por aprender y fortalecer mis habilidades
+                en programación. Me caracterizo por ser responsable, puntual, amable y respetuoso, y disfruto trabajar en equipo, 
+                comunicarme de manera efectiva y contribuir siempre con lo mejor de mí en cada proyecto.
             </div>
         </section>
 
-        <section class="secciones" id="Mis proyectos">
+      
+        <section class="secciones" id="proyectos">
             <h2>Mis proyectos</h2>
 
             <div class="contenedor-proyectos">
 
-            <article id="linea1" class="proyectos">
+                <article class="proyectos">
+                    <h2>Portafolio personal con (HTML, CSS, JS)</h2>
+                    <img src="HTML.png" alt="Logo HTML">
+                    <img src="css.png" alt="Logo CSS">
+                    <img src="js.png" alt="Logo JavaScript">
+                </article>
 
-                <h2>Portafolio personal con HTML,CSS y JavaScript.</h2>
-                <img src=".jpg" alt="Imagen de HTML">
+                <article class="proyectos">
+                    <h2>Impulso Tec</h2>
+                    <h2>Ayuda para programadores jóvenes sin experiencia</h2>
+                    <img src="impulso tec.png" alt="Logo Impulso Tec">
+                </article>
 
-            </article>
-             
-            <article id="linea2" class="proyectos">
-
-                <h2>IMPULSO TEC</h2>
-                <P>Ayuda a programadores jovenes sin experiencia</P>
-                <img src="impulso tec.png" alt="Foto del logo de IMPULSO TEC">
-
-            </article>    
-         </div>
+            </div>
         </section>
 
-        <section class="secciones" id="Temas de interes">
+        <section class="secciones" id="intereses">
             <h2>Temas de Interés</h2>
-            <p>
-                * Me gusta mucho ver fútbol y jugarlo.<br>
-                * Me gusta jugar videojuegos.<br>
-                * Me gusta el desarrollo web (HTML, CSS, Python, JavaScript).
-            </p>
+
+            <div class="contenedor-proyectos">
+
+                <article class="proyectos">
+                    <h2>Fútbol: ver y jugar</h2>
+                    <img src="cr7.png" alt="Cristiano Ronaldo">
+                </article>
+
+                <article class="proyectos">
+                    <h2>Videojuegos</h2>
+                    <img src="video.png" alt="Videojuegos">
+                </article>
+
+                <article class="proyectos">
+                    <h2>Desarrollo Web (HTML, CSS, Python, JavaScript)</h2>
+                    <img src="desarrollo.png" alt="Desarrollo web">
+                </article>
+
+            </div>
         </section>
 
-        <section class="secciones" id="Contacto">
+    
+        <section class="secciones" id="contacto">
             <h2>Contacto</h2>
             <p>
-                 📱 3122344828<br>
-                 📧 agudelomiguel803@gmail.com<br>
+                📱 3122344828 <br>
+                📧 agudelomiguel803@gmail.com
             </p>
-            </section>
+        </section>
 
+   
+        <form class="datos-form">
+            <h3>Envíame un mensaje</h3>
 
-            <form class="datos-form">
-                <h3>Envíame un mensaje</h3>
-                <form>
-                <input type="text" placeholder="Tu nombre" required>
-                <input type="email" placeholder="Tu correo" required>
-                <textarea placeholder="Tu mensaje" rows="4" required></textarea>
-                <button type="submit">Enviar</button>
-                </form>
-            </form>
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
 
+    </main>
 
-     </main>   
-        <footer>
-            <p>
-                <p>& 2025 Miguel angel agudelo | Todos los derechos reservados.</p>
-            </p>
-        </footer>
+    <footer>
+        <p>&copy; 2025 Miguel Ángel Agudelo | Todos los derechos reservados.</p>
+    </footer>
 
 </body>
 </html>

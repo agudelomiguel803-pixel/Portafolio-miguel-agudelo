@@ -25,7 +25,8 @@ html, body {
 
 body {
   padding: 5.5rem;  
-  height: 6rem;          
+  height: 6rem; 
+  background-image: url("");         
 }
 
 /* ENCABEZADO Y MENÚ DE NAVEGACIÓN */
@@ -87,11 +88,10 @@ main {
 }
 
 .secciones{
-  padding: 2rem; /* tamaño del recuadro blanco*/
-  text-align: left,; /*el texto de la seccion hacia la izquierda*/
+  padding: 10px; /* tamaño del recuadro blanco*/
   background-color: #ffffff; /* Fondo blanco limpio para las secciones */
-  margin: 3rem;
-  border-radius: 4.5rem;
+  margin: 2.5rem;
+  border-radius: 2rem;
   width: 100rem;
   box-shadow: 0.5rem 0.5rem 0.5rem #070707 
 }
@@ -107,7 +107,7 @@ main {
   height: 220%;
   object-fit: cover; /*para que la imagen no se distorcione y salga completa*/
   border-radius: 10rem;
-  border: 0.3rem solid #45d692
+  border: 0.3rem solid #334e68;
 }
 
 .Foto p{
@@ -134,7 +134,7 @@ p {
 .datos-form {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 1px;
     padding: 1rem;
     border-radius: 2rem;
     background-color: #f5f5f5; /* mismo estilo que otras secciones */
@@ -179,7 +179,70 @@ p {
     transform: scale(1);
 }
 
-/* PIE DE PÁGINA */
+
+.contenedor-proyectos {
+    display: flex;                 
+    flex-wrap: wrap;               /* Permite que las tarjetas bajen a la siguiente línea */
+    gap: 1rem;                   /* Espacio entre tarjetas */
+    padding:1rem;            /* Espacio interno */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;       /* Centra horizontalmente las tarjetas */
+    background: #ffffff;           /* Fondo sutil del contenedor */
+}
+
+
+.proyectos {
+    background: linear-gradient(145deg, #ffffff, #255163d0);
+    border-radius: 1rem;
+    padding:  2rem;
+    border: 1px solid #000000;
+    box-shadow:  8px 20px #0000001f;
+    text-align: center;
+    position: relative;
+    flex: 1 1 280px;               /* Permite que la tarjeta sea flexible y tenga ancho mínimo de 280px */
+    max-width: 350px;              /* Limita el ancho máximo de cada tarjeta */
+}
+
+/* EFECTO HOVER TARJETAS*/
+.proyectos:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 3px #05050544;
+    border-color: #07070769;
+    color: #334e68; /* quitado paréntesis extra */
+}
+
+
+/* -IMÁGENES DENTRO DE LAS TARJETAS  */
+.proyectos img {
+    width: 140px;
+    height: 180px;
+    object-fit: cover;
+    padding: 0.5rem;
+    background: #334e68; 
+    border-radius: 1.5rem; 
+    border: 2px solid #33333380; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --- HOVER IMAGEN --- */
+.proyectos img:hover {
+    transform: scale(1.15) rotate(3deg);
+    box-shadow: 0 5px 15px rgba(20, 19, 19, 0.2); /* sombra más ligera */
+}
+
+
+/* TÍTULOS TARJETAS*/
+.proyectos h2 {
+    font-size: 1.5rem;
+    font-weight: 800px;
+    margin-top: 1rem;
+    margin-bottom: 0.7rem;
+    color: #334e68;
+}
+
+/* FOOTER*/
 footer {
   border-radius: 20px;
   text-align: center;
@@ -199,6 +262,126 @@ footer:hover {
   background-color: #6a8da1;
   transform: scale(1.03);
 }
+
+
+@media (max-width: 1024px) {
+  html, body {
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+
+  header {
+    width: 100%;
+    padding: 1rem 2rem;
+    text-align: left;
+  }
+
+  .menu h2 {
+    margin-left: 0;
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--color-menu);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease;
+  }
+
+  nav ul li {
+    text-align: center;
+    padding: 1rem 0;
+  }
+
+  /* Mostrar menú al activar checkbox */
+  #menu-toggle:checked + label + ul {
+    max-height: 500px; /* Ajusta según cantidad de elementos */
+  }
+
+  .hamburguesa {
+    display: block;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 2rem;
+    transform: translateY(-50%);
+    width: 35px;
+    height: 30px;
+    z-index: 1100;
+  }
+
+  .hamburguesa span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background-color: #cbd5e0;
+    margin-bottom: 6px;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  /* Animación de hamburguesa al abrir */
+  #menu-toggle:checked + label span:nth-child(1) {
+    transform: rotate(45deg) translate(7px, 7px);
+  }
+  #menu-toggle:checked + label span:nth-child(2) {
+    opacity: 0;
+  }
+  #menu-toggle:checked + label span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+  }
+
+  nav a {
+    font-size: 1.5rem;
+  }
+}
+
+/* Ajustes para secciones en móviles */
+@media (max-width: 768px) {
+  .secciones {
+    width: 90%;
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+
+  .Foto {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .Foto img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .contenedor-proyectos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .proyectos {
+    max-width: 90%;
+    margin-bottom: 1.5rem;
+  }
+
+  .datos-form {
+    width: 90%;
+    padding: 1rem;
+  }
+}
+
+
+
+
+
 
 
 
